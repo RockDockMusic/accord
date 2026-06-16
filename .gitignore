@@ -1,0 +1,14 @@
+node_modules/
+out/
+.next/
+.env
+
+# python / gltest
+__pycache__/
+.pytest_cache/
+.gltest_cache/
+artifacts/
+*.pyc
+
+# logs
+*.log
